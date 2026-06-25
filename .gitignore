@@ -1,0 +1,62 @@
+# Python bytecode and build output
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments and caches
+.venv/
+.uv-cache/
+.cache/
+.tmp/
+
+# Local AI/Trellis workspace metadata
+.agents/
+.codex/
+.trellis/
+.playwright-mcp/
+AGENTS.md
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime logs and generated TTS data
+logs/
+outputs/
+data/
+!backend/app/data/
+!backend/app/data/edge_voice_catalog.json
+output.log
+nohup.out
+backend.log
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/openapi.json
+
+# npm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

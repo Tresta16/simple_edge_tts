@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-labelledby="title desc">
+  <title id="title">Simple Edge TTS logo</title>
+  <desc id="desc">A microphone and waveform mark for Simple Edge TTS.</desc>
+  <rect width="112" height="112" rx="24" fill="#0f172a"/>
+  <rect x="39" y="22" width="34" height="50" rx="17" fill="#ffffff"/>
+  <rect x="48" y="31" width="16" height="32" rx="8" fill="#38bdf8"/>
+  <path d="M29 54c0 15 11 27 27 27s27-12 27-27" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M56 81v12" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M41 93h30" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M24 34v18M88 34v18" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+</svg>

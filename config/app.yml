@@ -1,0 +1,16 @@
+# Runtime configuration for local production-style startup.
+#
+# The start scripts support this small YAML subset only:
+# nested sections plus scalar string, number, and boolean values.
+server:
+  backend_host: "127.0.0.1"
+  backend_port: 38000
+  frontend_host: "127.0.0.1"
+  frontend_port: 35173
+  backend_ready_timeout_seconds: 60
+
+storage:
+  database_url: "sqlite:///data/tts_app.db"
+
+frontend:
+  rebuild_on_start: true

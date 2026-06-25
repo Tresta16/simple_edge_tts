@@ -1,0 +1,32 @@
+[project]
+name = "simple-edge-tts"
+version = "0.1.0"
+description = "A FastAPI and React Edge-TTS speech synthesis tool with SQLite history."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "audioop-lts",
+    "edge-tts",
+    "fastapi",
+    "httpx",
+    "loguru",
+    "pydub",
+    "python-docx",
+    "python-multipart",
+    "pydantic-settings",
+    "sqlmodel",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.uv]
+package = false
+cache-dir = ".cache/uv"
+index-url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]

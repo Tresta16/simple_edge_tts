@@ -1,0 +1,612 @@
+{
+  "default_category": "英语 · 美国 · en-US",
+  "default_voice": "Aria · 女声 · 新闻/小说 · 积极/自信 · en-US-AriaNeural",
+  "categories": {
+    "阿非利卡语 · 南非 · af-ZA": {
+      "Adri · 女声 · 通用 · 友好/积极 · af-ZA-AdriNeural": "af-ZA-AdriNeural",
+      "Willem · 男声 · 通用 · 友好/积极 · af-ZA-WillemNeural": "af-ZA-WillemNeural"
+    },
+    "阿姆哈拉语 · 埃塞俄比亚 · am-ET": {
+      "Ameha · 男声 · 通用 · 友好/积极 · am-ET-AmehaNeural": "am-ET-AmehaNeural",
+      "Mekdes · 女声 · 通用 · 友好/积极 · am-ET-MekdesNeural": "am-ET-MekdesNeural"
+    },
+    "阿拉伯语 · 阿联酋 · ar-AE": {
+      "Fatima · 女声 · 通用 · 友好/积极 · ar-AE-FatimaNeural": "ar-AE-FatimaNeural",
+      "Hamdan · 男声 · 通用 · 友好/积极 · ar-AE-HamdanNeural": "ar-AE-HamdanNeural"
+    },
+    "阿拉伯语 · 巴林 · ar-BH": {
+      "Ali · 男声 · 通用 · 友好/积极 · ar-BH-AliNeural": "ar-BH-AliNeural",
+      "Laila · 女声 · 通用 · 友好/积极 · ar-BH-LailaNeural": "ar-BH-LailaNeural"
+    },
+    "阿拉伯语 · 阿尔及利亚 · ar-DZ": {
+      "Amina · 女声 · 通用 · 友好/积极 · ar-DZ-AminaNeural": "ar-DZ-AminaNeural",
+      "Ismael · 男声 · 通用 · 友好/积极 · ar-DZ-IsmaelNeural": "ar-DZ-IsmaelNeural"
+    },
+    "阿拉伯语 · 埃及 · ar-EG": {
+      "Salma · 女声 · 通用 · 友好/积极 · ar-EG-SalmaNeural": "ar-EG-SalmaNeural",
+      "Shakir · 男声 · 通用 · 友好/积极 · ar-EG-ShakirNeural": "ar-EG-ShakirNeural"
+    },
+    "阿拉伯语 · 伊拉克 · ar-IQ": {
+      "Bassel · 男声 · 通用 · 友好/积极 · ar-IQ-BasselNeural": "ar-IQ-BasselNeural",
+      "Rana · 女声 · 通用 · 友好/积极 · ar-IQ-RanaNeural": "ar-IQ-RanaNeural"
+    },
+    "阿拉伯语 · 约旦 · ar-JO": {
+      "Sana · 女声 · 通用 · 友好/积极 · ar-JO-SanaNeural": "ar-JO-SanaNeural",
+      "Taim · 男声 · 通用 · 友好/积极 · ar-JO-TaimNeural": "ar-JO-TaimNeural"
+    },
+    "阿拉伯语 · 科威特 · ar-KW": {
+      "Fahed · 男声 · 通用 · 友好/积极 · ar-KW-FahedNeural": "ar-KW-FahedNeural",
+      "Noura · 女声 · 通用 · 友好/积极 · ar-KW-NouraNeural": "ar-KW-NouraNeural"
+    },
+    "阿拉伯语 · 黎巴嫩 · ar-LB": {
+      "Layla · 女声 · 通用 · 友好/积极 · ar-LB-LaylaNeural": "ar-LB-LaylaNeural",
+      "Rami · 男声 · 通用 · 友好/积极 · ar-LB-RamiNeural": "ar-LB-RamiNeural"
+    },
+    "阿拉伯语 · 利比亚 · ar-LY": {
+      "Iman · 女声 · 通用 · 友好/积极 · ar-LY-ImanNeural": "ar-LY-ImanNeural",
+      "Omar · 男声 · 通用 · 友好/积极 · ar-LY-OmarNeural": "ar-LY-OmarNeural"
+    },
+    "阿拉伯语 · 摩洛哥 · ar-MA": {
+      "Jamal · 男声 · 通用 · 友好/积极 · ar-MA-JamalNeural": "ar-MA-JamalNeural",
+      "Mouna · 女声 · 通用 · 友好/积极 · ar-MA-MounaNeural": "ar-MA-MounaNeural"
+    },
+    "阿拉伯语 · 阿曼 · ar-OM": {
+      "Abdullah · 男声 · 通用 · 友好/积极 · ar-OM-AbdullahNeural": "ar-OM-AbdullahNeural",
+      "Aysha · 女声 · 通用 · 友好/积极 · ar-OM-AyshaNeural": "ar-OM-AyshaNeural"
+    },
+    "阿拉伯语 · 卡塔尔 · ar-QA": {
+      "Amal · 女声 · 通用 · 友好/积极 · ar-QA-AmalNeural": "ar-QA-AmalNeural",
+      "Moaz · 男声 · 通用 · 友好/积极 · ar-QA-MoazNeural": "ar-QA-MoazNeural"
+    },
+    "阿拉伯语 · 沙特阿拉伯 · ar-SA": {
+      "Hamed · 男声 · 通用 · 友好/积极 · ar-SA-HamedNeural": "ar-SA-HamedNeural",
+      "Zariyah · 女声 · 通用 · 友好/积极 · ar-SA-ZariyahNeural": "ar-SA-ZariyahNeural"
+    },
+    "阿拉伯语 · 叙利亚 · ar-SY": {
+      "Amany · 女声 · 通用 · 友好/积极 · ar-SY-AmanyNeural": "ar-SY-AmanyNeural",
+      "Laith · 男声 · 通用 · 友好/积极 · ar-SY-LaithNeural": "ar-SY-LaithNeural"
+    },
+    "阿拉伯语 · 突尼斯 · ar-TN": {
+      "Hedi · 男声 · 通用 · 友好/积极 · ar-TN-HediNeural": "ar-TN-HediNeural",
+      "Reem · 女声 · 通用 · 友好/积极 · ar-TN-ReemNeural": "ar-TN-ReemNeural"
+    },
+    "阿拉伯语 · 也门 · ar-YE": {
+      "Maryam · 女声 · 通用 · 友好/积极 · ar-YE-MaryamNeural": "ar-YE-MaryamNeural",
+      "Saleh · 男声 · 通用 · 友好/积极 · ar-YE-SalehNeural": "ar-YE-SalehNeural"
+    },
+    "阿塞拜疆语 · 阿塞拜疆 · az-AZ": {
+      "Babek · 男声 · 通用 · 友好/积极 · az-AZ-BabekNeural": "az-AZ-BabekNeural",
+      "Banu · 女声 · 通用 · 友好/积极 · az-AZ-BanuNeural": "az-AZ-BanuNeural"
+    },
+    "保加利亚语 · 保加利亚 · bg-BG": {
+      "Borislav · 男声 · 通用 · 友好/积极 · bg-BG-BorislavNeural": "bg-BG-BorislavNeural",
+      "Kalina · 女声 · 通用 · 友好/积极 · bg-BG-KalinaNeural": "bg-BG-KalinaNeural"
+    },
+    "孟加拉语 · 孟加拉国 · bn-BD": {
+      "Nabanita · 女声 · 通用 · 友好/积极 · bn-BD-NabanitaNeural": "bn-BD-NabanitaNeural",
+      "Pradeep · 男声 · 通用 · 友好/积极 · bn-BD-PradeepNeural": "bn-BD-PradeepNeural"
+    },
+    "孟加拉语 · 印度 · bn-IN": {
+      "Bashkar · 男声 · 通用 · 友好/积极 · bn-IN-BashkarNeural": "bn-IN-BashkarNeural",
+      "Tanishaa · 女声 · 通用 · 友好/积极 · bn-IN-TanishaaNeural": "bn-IN-TanishaaNeural"
+    },
+    "波斯尼亚语 · 波斯尼亚和黑塞哥维那 · bs-BA": {
+      "Goran · 男声 · 通用 · 友好/积极 · bs-BA-GoranNeural": "bs-BA-GoranNeural",
+      "Vesna · 女声 · 通用 · 友好/积极 · bs-BA-VesnaNeural": "bs-BA-VesnaNeural"
+    },
+    "加泰罗尼亚语 · 西班牙 · ca-ES": {
+      "Enric · 男声 · 通用 · 友好/积极 · ca-ES-EnricNeural": "ca-ES-EnricNeural",
+      "Joana · 女声 · 通用 · 友好/积极 · ca-ES-JoanaNeural": "ca-ES-JoanaNeural"
+    },
+    "捷克语 · 捷克 · cs-CZ": {
+      "Antonin · 男声 · 通用 · 友好/积极 · cs-CZ-AntoninNeural": "cs-CZ-AntoninNeural",
+      "Vlasta · 女声 · 通用 · 友好/积极 · cs-CZ-VlastaNeural": "cs-CZ-VlastaNeural"
+    },
+    "威尔士语 · 英国 · cy-GB": {
+      "Aled · 男声 · 通用 · 友好/积极 · cy-GB-AledNeural": "cy-GB-AledNeural",
+      "Nia · 女声 · 通用 · 友好/积极 · cy-GB-NiaNeural": "cy-GB-NiaNeural"
+    },
+    "丹麦语 · 丹麦 · da-DK": {
+      "Christel · 女声 · 通用 · 友好/积极 · da-DK-ChristelNeural": "da-DK-ChristelNeural",
+      "Jeppe · 男声 · 通用 · 友好/积极 · da-DK-JeppeNeural": "da-DK-JeppeNeural"
+    },
+    "德语 · 奥地利 · de-AT": {
+      "Ingrid · 女声 · 通用 · 友好/积极 · de-AT-IngridNeural": "de-AT-IngridNeural",
+      "Jonas · 男声 · 通用 · 友好/积极 · de-AT-JonasNeural": "de-AT-JonasNeural"
+    },
+    "德语 · 瑞士 · de-CH": {
+      "Jan · 男声 · 通用 · 友好/积极 · de-CH-JanNeural": "de-CH-JanNeural",
+      "Leni · 女声 · 通用 · 友好/积极 · de-CH-LeniNeural": "de-CH-LeniNeural"
+    },
+    "德语 · 德国 · de-DE": {
+      "Amala · 女声 · 通用 · 友好/积极 · de-DE-AmalaNeural": "de-DE-AmalaNeural",
+      "Conrad · 男声 · 通用 · 友好/积极 · de-DE-ConradNeural": "de-DE-ConradNeural",
+      "FlorianMultilingual · 男声 · 通用 · 友好/积极 · de-DE-FlorianMultilingualNeural": "de-DE-FlorianMultilingualNeural",
+      "Katja · 女声 · 通用 · 友好/积极 · de-DE-KatjaNeural": "de-DE-KatjaNeural",
+      "Killian · 男声 · 通用 · 友好/积极 · de-DE-KillianNeural": "de-DE-KillianNeural",
+      "SeraphinaMultilingual · 女声 · 通用 · 友好/积极 · de-DE-SeraphinaMultilingualNeural": "de-DE-SeraphinaMultilingualNeural"
+    },
+    "希腊语 · 希腊 · el-GR": {
+      "Athina · 女声 · 通用 · 友好/积极 · el-GR-AthinaNeural": "el-GR-AthinaNeural",
+      "Nestoras · 男声 · 通用 · 友好/积极 · el-GR-NestorasNeural": "el-GR-NestorasNeural"
+    },
+    "英语 · 澳大利亚 · en-AU": {
+      "Natasha · 女声 · 通用 · 友好/积极 · en-AU-NatashaNeural": "en-AU-NatashaNeural",
+      "WilliamMultilingual · 男声 · 通用 · 友好/积极 · en-AU-WilliamMultilingualNeural": "en-AU-WilliamMultilingualNeural"
+    },
+    "英语 · 加拿大 · en-CA": {
+      "Clara · 女声 · 通用 · 友好/积极 · en-CA-ClaraNeural": "en-CA-ClaraNeural",
+      "Liam · 男声 · 通用 · 友好/积极 · en-CA-LiamNeural": "en-CA-LiamNeural"
+    },
+    "英语 · 英国 · en-GB": {
+      "Libby · 女声 · 通用 · 友好/积极 · en-GB-LibbyNeural": "en-GB-LibbyNeural",
+      "Maisie · 女声 · 通用 · 友好/积极 · en-GB-MaisieNeural": "en-GB-MaisieNeural",
+      "Ryan · 男声 · 通用 · 友好/积极 · en-GB-RyanNeural": "en-GB-RyanNeural",
+      "Sonia · 女声 · 通用 · 友好/积极 · en-GB-SoniaNeural": "en-GB-SoniaNeural",
+      "Thomas · 男声 · 通用 · 友好/积极 · en-GB-ThomasNeural": "en-GB-ThomasNeural"
+    },
+    "英语 · 中国香港 · en-HK": {
+      "Sam · 男声 · 通用 · 友好/积极 · en-HK-SamNeural": "en-HK-SamNeural",
+      "Yan · 女声 · 通用 · 友好/积极 · en-HK-YanNeural": "en-HK-YanNeural"
+    },
+    "英语 · 爱尔兰 · en-IE": {
+      "Connor · 男声 · 通用 · 友好/积极 · en-IE-ConnorNeural": "en-IE-ConnorNeural",
+      "Emily · 女声 · 通用 · 友好/积极 · en-IE-EmilyNeural": "en-IE-EmilyNeural"
+    },
+    "英语 · 印度 · en-IN": {
+      "NeerjaExpressive · 女声 · 通用 · 友好/积极 · en-IN-NeerjaExpressiveNeural": "en-IN-NeerjaExpressiveNeural",
+      "Neerja · 女声 · 通用 · 友好/积极 · en-IN-NeerjaNeural": "en-IN-NeerjaNeural",
+      "Prabhat · 男声 · 通用 · 友好/积极 · en-IN-PrabhatNeural": "en-IN-PrabhatNeural"
+    },
+    "英语 · 肯尼亚 · en-KE": {
+      "Asilia · 女声 · 通用 · 友好/积极 · en-KE-AsiliaNeural": "en-KE-AsiliaNeural",
+      "Chilemba · 男声 · 通用 · 友好/积极 · en-KE-ChilembaNeural": "en-KE-ChilembaNeural"
+    },
+    "英语 · 尼日利亚 · en-NG": {
+      "Abeo · 男声 · 通用 · 友好/积极 · en-NG-AbeoNeural": "en-NG-AbeoNeural",
+      "Ezinne · 女声 · 通用 · 友好/积极 · en-NG-EzinneNeural": "en-NG-EzinneNeural"
+    },
+    "英语 · 新西兰 · en-NZ": {
+      "Mitchell · 男声 · 通用 · 友好/积极 · en-NZ-MitchellNeural": "en-NZ-MitchellNeural",
+      "Molly · 女声 · 通用 · 友好/积极 · en-NZ-MollyNeural": "en-NZ-MollyNeural"
+    },
+    "英语 · 菲律宾 · en-PH": {
+      "James · 男声 · 通用 · 友好/积极 · en-PH-JamesNeural": "en-PH-JamesNeural",
+      "Rosa · 女声 · 通用 · 友好/积极 · en-PH-RosaNeural": "en-PH-RosaNeural"
+    },
+    "英语 · 新加坡 · en-SG": {
+      "Luna · 女声 · 通用 · 友好/积极 · en-SG-LunaNeural": "en-SG-LunaNeural",
+      "Wayne · 男声 · 通用 · 友好/积极 · en-SG-WayneNeural": "en-SG-WayneNeural"
+    },
+    "英语 · 坦桑尼亚 · en-TZ": {
+      "Elimu · 男声 · 通用 · 友好/积极 · en-TZ-ElimuNeural": "en-TZ-ElimuNeural",
+      "Imani · 女声 · 通用 · 友好/积极 · en-TZ-ImaniNeural": "en-TZ-ImaniNeural"
+    },
+    "英语 · 美国 · en-US": {
+      "Ana · 女声 · 动画/对话 · 可爱 · en-US-AnaNeural": "en-US-AnaNeural",
+      "AndrewMultilingual · 男声 · 对话/助手 · 温暖/自信/真实/真诚 · en-US-AndrewMultilingualNeural": "en-US-AndrewMultilingualNeural",
+      "Andrew · 男声 · 对话/助手 · 温暖/自信/真实/真诚 · en-US-AndrewNeural": "en-US-AndrewNeural",
+      "Aria · 女声 · 新闻/小说 · 积极/自信 · en-US-AriaNeural": "en-US-AriaNeural",
+      "AvaMultilingual · 女声 · 对话/助手 · 表现力/关怀/悦耳/友好 · en-US-AvaMultilingualNeural": "en-US-AvaMultilingualNeural",
+      "Ava · 女声 · 对话/助手 · 表现力/关怀/悦耳/友好 · en-US-AvaNeural": "en-US-AvaNeural",
+      "BrianMultilingual · 男声 · 对话/助手 · 亲和/自然/真挚 · en-US-BrianMultilingualNeural": "en-US-BrianMultilingualNeural",
+      "Brian · 男声 · 对话/助手 · 亲和/自然/真挚 · en-US-BrianNeural": "en-US-BrianNeural",
+      "Christopher · 男声 · 新闻/小说 · 可靠/权威 · en-US-ChristopherNeural": "en-US-ChristopherNeural",
+      "EmmaMultilingual · 女声 · 对话/助手 · 愉悦/清晰/谈话感 · en-US-EmmaMultilingualNeural": "en-US-EmmaMultilingualNeural",
+      "Emma · 女声 · 对话/助手 · 愉悦/清晰/谈话感 · en-US-EmmaNeural": "en-US-EmmaNeural",
+      "Eric · 男声 · 新闻/小说 · 理性 · en-US-EricNeural": "en-US-EricNeural",
+      "Guy · 男声 · 新闻/小说 · 热情 · en-US-GuyNeural": "en-US-GuyNeural",
+      "Jenny · 女声 · 通用 · 友好/体贴/舒缓 · en-US-JennyNeural": "en-US-JennyNeural",
+      "Michelle · 女声 · 新闻/小说 · 友好/悦耳 · en-US-MichelleNeural": "en-US-MichelleNeural",
+      "Roger · 男声 · 新闻/小说 · 活泼 · en-US-RogerNeural": "en-US-RogerNeural",
+      "Steffan · 男声 · 新闻/小说 · 理性 · en-US-SteffanNeural": "en-US-SteffanNeural"
+    },
+    "英语 · 南非 · en-ZA": {
+      "Leah · 女声 · 通用 · 友好/积极 · en-ZA-LeahNeural": "en-ZA-LeahNeural",
+      "Luke · 男声 · 通用 · 友好/积极 · en-ZA-LukeNeural": "en-ZA-LukeNeural"
+    },
+    "西班牙语 · 阿根廷 · es-AR": {
+      "Elena · 女声 · 通用 · 友好/积极 · es-AR-ElenaNeural": "es-AR-ElenaNeural",
+      "Tomas · 男声 · 通用 · 友好/积极 · es-AR-TomasNeural": "es-AR-TomasNeural"
+    },
+    "西班牙语 · 玻利维亚 · es-BO": {
+      "Marcelo · 男声 · 通用 · 友好/积极 · es-BO-MarceloNeural": "es-BO-MarceloNeural",
+      "Sofia · 女声 · 通用 · 友好/积极 · es-BO-SofiaNeural": "es-BO-SofiaNeural"
+    },
+    "西班牙语 · 智利 · es-CL": {
+      "Catalina · 女声 · 通用 · 友好/积极 · es-CL-CatalinaNeural": "es-CL-CatalinaNeural",
+      "Lorenzo · 男声 · 通用 · 友好/积极 · es-CL-LorenzoNeural": "es-CL-LorenzoNeural"
+    },
+    "西班牙语 · 哥伦比亚 · es-CO": {
+      "Gonzalo · 男声 · 通用 · 友好/积极 · es-CO-GonzaloNeural": "es-CO-GonzaloNeural",
+      "Salome · 女声 · 通用 · 友好/积极 · es-CO-SalomeNeural": "es-CO-SalomeNeural"
+    },
+    "西班牙语 · 哥斯达黎加 · es-CR": {
+      "Juan · 男声 · 通用 · 友好/积极 · es-CR-JuanNeural": "es-CR-JuanNeural",
+      "Maria · 女声 · 通用 · 友好/积极 · es-CR-MariaNeural": "es-CR-MariaNeural"
+    },
+    "西班牙语 · 古巴 · es-CU": {
+      "Belkys · 女声 · 通用 · 友好/积极 · es-CU-BelkysNeural": "es-CU-BelkysNeural",
+      "Manuel · 男声 · 通用 · 友好/积极 · es-CU-ManuelNeural": "es-CU-ManuelNeural"
+    },
+    "西班牙语 · 多米尼加 · es-DO": {
+      "Emilio · 男声 · 通用 · 友好/积极 · es-DO-EmilioNeural": "es-DO-EmilioNeural",
+      "Ramona · 女声 · 通用 · 友好/积极 · es-DO-RamonaNeural": "es-DO-RamonaNeural"
+    },
+    "西班牙语 · 厄瓜多尔 · es-EC": {
+      "Andrea · 女声 · 通用 · 友好/积极 · es-EC-AndreaNeural": "es-EC-AndreaNeural",
+      "Luis · 男声 · 通用 · 友好/积极 · es-EC-LuisNeural": "es-EC-LuisNeural"
+    },
+    "西班牙语 · 西班牙 · es-ES": {
+      "Alvaro · 男声 · 通用 · 友好/积极 · es-ES-AlvaroNeural": "es-ES-AlvaroNeural",
+      "Elvira · 女声 · 通用 · 友好/积极 · es-ES-ElviraNeural": "es-ES-ElviraNeural",
+      "Ximena · 女声 · 通用 · 友好/积极 · es-ES-XimenaNeural": "es-ES-XimenaNeural"
+    },
+    "西班牙语 · 赤道几内亚 · es-GQ": {
+      "Javier · 男声 · 通用 · 友好/积极 · es-GQ-JavierNeural": "es-GQ-JavierNeural",
+      "Teresa · 女声 · 通用 · 友好/积极 · es-GQ-TeresaNeural": "es-GQ-TeresaNeural"
+    },
+    "西班牙语 · 危地马拉 · es-GT": {
+      "Andres · 男声 · 通用 · 友好/积极 · es-GT-AndresNeural": "es-GT-AndresNeural",
+      "Marta · 女声 · 通用 · 友好/积极 · es-GT-MartaNeural": "es-GT-MartaNeural"
+    },
+    "西班牙语 · 洪都拉斯 · es-HN": {
+      "Carlos · 男声 · 通用 · 友好/积极 · es-HN-CarlosNeural": "es-HN-CarlosNeural",
+      "Karla · 女声 · 通用 · 友好/积极 · es-HN-KarlaNeural": "es-HN-KarlaNeural"
+    },
+    "西班牙语 · 墨西哥 · es-MX": {
+      "Dalia · 女声 · 通用 · 友好/积极 · es-MX-DaliaNeural": "es-MX-DaliaNeural",
+      "Jorge · 男声 · 通用 · 友好/积极 · es-MX-JorgeNeural": "es-MX-JorgeNeural"
+    },
+    "西班牙语 · 尼加拉瓜 · es-NI": {
+      "Federico · 男声 · 通用 · 友好/积极 · es-NI-FedericoNeural": "es-NI-FedericoNeural",
+      "Yolanda · 女声 · 通用 · 友好/积极 · es-NI-YolandaNeural": "es-NI-YolandaNeural"
+    },
+    "西班牙语 · 巴拿马 · es-PA": {
+      "Margarita · 女声 · 通用 · 友好/积极 · es-PA-MargaritaNeural": "es-PA-MargaritaNeural",
+      "Roberto · 男声 · 通用 · 友好/积极 · es-PA-RobertoNeural": "es-PA-RobertoNeural"
+    },
+    "西班牙语 · 秘鲁 · es-PE": {
+      "Alex · 男声 · 通用 · 友好/积极 · es-PE-AlexNeural": "es-PE-AlexNeural",
+      "Camila · 女声 · 通用 · 友好/积极 · es-PE-CamilaNeural": "es-PE-CamilaNeural"
+    },
+    "西班牙语 · 波多黎各 · es-PR": {
+      "Karina · 女声 · 通用 · 友好/积极 · es-PR-KarinaNeural": "es-PR-KarinaNeural",
+      "Victor · 男声 · 通用 · 友好/积极 · es-PR-VictorNeural": "es-PR-VictorNeural"
+    },
+    "西班牙语 · 巴拉圭 · es-PY": {
+      "Mario · 男声 · 通用 · 友好/积极 · es-PY-MarioNeural": "es-PY-MarioNeural",
+      "Tania · 女声 · 通用 · 友好/积极 · es-PY-TaniaNeural": "es-PY-TaniaNeural"
+    },
+    "西班牙语 · 萨尔瓦多 · es-SV": {
+      "Lorena · 女声 · 通用 · 友好/积极 · es-SV-LorenaNeural": "es-SV-LorenaNeural",
+      "Rodrigo · 男声 · 通用 · 友好/积极 · es-SV-RodrigoNeural": "es-SV-RodrigoNeural"
+    },
+    "西班牙语 · 美国 · es-US": {
+      "Alonso · 男声 · 通用 · 友好/积极 · es-US-AlonsoNeural": "es-US-AlonsoNeural",
+      "Paloma · 女声 · 通用 · 友好/积极 · es-US-PalomaNeural": "es-US-PalomaNeural"
+    },
+    "西班牙语 · 乌拉圭 · es-UY": {
+      "Mateo · 男声 · 通用 · 友好/积极 · es-UY-MateoNeural": "es-UY-MateoNeural",
+      "Valentina · 女声 · 通用 · 友好/积极 · es-UY-ValentinaNeural": "es-UY-ValentinaNeural"
+    },
+    "西班牙语 · 委内瑞拉 · es-VE": {
+      "Paola · 女声 · 通用 · 友好/积极 · es-VE-PaolaNeural": "es-VE-PaolaNeural",
+      "Sebastian · 男声 · 通用 · 友好/积极 · es-VE-SebastianNeural": "es-VE-SebastianNeural"
+    },
+    "爱沙尼亚语 · 爱沙尼亚 · et-EE": {
+      "Anu · 女声 · 通用 · 友好/积极 · et-EE-AnuNeural": "et-EE-AnuNeural",
+      "Kert · 男声 · 通用 · 友好/积极 · et-EE-KertNeural": "et-EE-KertNeural"
+    },
+    "波斯语 · 伊朗 · fa-IR": {
+      "Dilara · 女声 · 通用 · 友好/积极 · fa-IR-DilaraNeural": "fa-IR-DilaraNeural",
+      "Farid · 男声 · 通用 · 友好/积极 · fa-IR-FaridNeural": "fa-IR-FaridNeural"
+    },
+    "芬兰语 · 芬兰 · fi-FI": {
+      "Harri · 男声 · 通用 · 友好/积极 · fi-FI-HarriNeural": "fi-FI-HarriNeural",
+      "Noora · 女声 · 通用 · 友好/积极 · fi-FI-NooraNeural": "fi-FI-NooraNeural"
+    },
+    "菲律宾语 · 菲律宾 · fil-PH": {
+      "Angelo · 男声 · 通用 · 友好/积极 · fil-PH-AngeloNeural": "fil-PH-AngeloNeural",
+      "Blessica · 女声 · 通用 · 友好/积极 · fil-PH-BlessicaNeural": "fil-PH-BlessicaNeural"
+    },
+    "法语 · 比利时 · fr-BE": {
+      "Charline · 女声 · 通用 · 友好/积极 · fr-BE-CharlineNeural": "fr-BE-CharlineNeural",
+      "Gerard · 男声 · 通用 · 友好/积极 · fr-BE-GerardNeural": "fr-BE-GerardNeural"
+    },
+    "法语 · 加拿大 · fr-CA": {
+      "Antoine · 男声 · 通用 · 友好/积极 · fr-CA-AntoineNeural": "fr-CA-AntoineNeural",
+      "Jean · 男声 · 通用 · 友好/积极 · fr-CA-JeanNeural": "fr-CA-JeanNeural",
+      "Sylvie · 女声 · 通用 · 友好/积极 · fr-CA-SylvieNeural": "fr-CA-SylvieNeural",
+      "Thierry · 男声 · 通用 · 友好/积极 · fr-CA-ThierryNeural": "fr-CA-ThierryNeural"
+    },
+    "法语 · 瑞士 · fr-CH": {
+      "Ariane · 女声 · 通用 · 友好/积极 · fr-CH-ArianeNeural": "fr-CH-ArianeNeural",
+      "Fabrice · 男声 · 通用 · 友好/积极 · fr-CH-FabriceNeural": "fr-CH-FabriceNeural"
+    },
+    "法语 · 法国 · fr-FR": {
+      "Denise · 女声 · 通用 · 友好/积极 · fr-FR-DeniseNeural": "fr-FR-DeniseNeural",
+      "Eloise · 女声 · 通用 · 友好/积极 · fr-FR-EloiseNeural": "fr-FR-EloiseNeural",
+      "Henri · 男声 · 通用 · 友好/积极 · fr-FR-HenriNeural": "fr-FR-HenriNeural",
+      "RemyMultilingual · 男声 · 通用 · 友好/积极 · fr-FR-RemyMultilingualNeural": "fr-FR-RemyMultilingualNeural",
+      "VivienneMultilingual · 女声 · 通用 · 友好/积极 · fr-FR-VivienneMultilingualNeural": "fr-FR-VivienneMultilingualNeural"
+    },
+    "爱尔兰语 · 爱尔兰 · ga-IE": {
+      "Colm · 男声 · 通用 · 友好/积极 · ga-IE-ColmNeural": "ga-IE-ColmNeural",
+      "Orla · 女声 · 通用 · 友好/积极 · ga-IE-OrlaNeural": "ga-IE-OrlaNeural"
+    },
+    "加利西亚语 · 西班牙 · gl-ES": {
+      "Roi · 男声 · 通用 · 友好/积极 · gl-ES-RoiNeural": "gl-ES-RoiNeural",
+      "Sabela · 女声 · 通用 · 友好/积极 · gl-ES-SabelaNeural": "gl-ES-SabelaNeural"
+    },
+    "古吉拉特语 · 印度 · gu-IN": {
+      "Dhwani · 女声 · 通用 · 友好/积极 · gu-IN-DhwaniNeural": "gu-IN-DhwaniNeural",
+      "Niranjan · 男声 · 通用 · 友好/积极 · gu-IN-NiranjanNeural": "gu-IN-NiranjanNeural"
+    },
+    "希伯来语 · 以色列 · he-IL": {
+      "Avri · 男声 · 通用 · 友好/积极 · he-IL-AvriNeural": "he-IL-AvriNeural",
+      "Hila · 女声 · 通用 · 友好/积极 · he-IL-HilaNeural": "he-IL-HilaNeural"
+    },
+    "印地语 · 印度 · hi-IN": {
+      "Madhur · 男声 · 通用 · 友好/积极 · hi-IN-MadhurNeural": "hi-IN-MadhurNeural",
+      "Swara · 女声 · 通用 · 友好/积极 · hi-IN-SwaraNeural": "hi-IN-SwaraNeural"
+    },
+    "克罗地亚语 · 克罗地亚 · hr-HR": {
+      "Gabrijela · 女声 · 通用 · 友好/积极 · hr-HR-GabrijelaNeural": "hr-HR-GabrijelaNeural",
+      "Srecko · 男声 · 通用 · 友好/积极 · hr-HR-SreckoNeural": "hr-HR-SreckoNeural"
+    },
+    "匈牙利语 · 匈牙利 · hu-HU": {
+      "Noemi · 女声 · 通用 · 友好/积极 · hu-HU-NoemiNeural": "hu-HU-NoemiNeural",
+      "Tamas · 男声 · 通用 · 友好/积极 · hu-HU-TamasNeural": "hu-HU-TamasNeural"
+    },
+    "印尼语 · 印度尼西亚 · id-ID": {
+      "Ardi · 男声 · 通用 · 友好/积极 · id-ID-ArdiNeural": "id-ID-ArdiNeural",
+      "Gadis · 女声 · 通用 · 友好/积极 · id-ID-GadisNeural": "id-ID-GadisNeural"
+    },
+    "冰岛语 · 冰岛 · is-IS": {
+      "Gudrun · 女声 · 通用 · 友好/积极 · is-IS-GudrunNeural": "is-IS-GudrunNeural",
+      "Gunnar · 男声 · 通用 · 友好/积极 · is-IS-GunnarNeural": "is-IS-GunnarNeural"
+    },
+    "意大利语 · 意大利 · it-IT": {
+      "Diego · 男声 · 通用 · 友好/积极 · it-IT-DiegoNeural": "it-IT-DiegoNeural",
+      "Elsa · 女声 · 通用 · 友好/积极 · it-IT-ElsaNeural": "it-IT-ElsaNeural",
+      "GiuseppeMultilingual · 男声 · 通用 · 友好/积极 · it-IT-GiuseppeMultilingualNeural": "it-IT-GiuseppeMultilingualNeural",
+      "Isabella · 女声 · 通用 · 友好/积极 · it-IT-IsabellaNeural": "it-IT-IsabellaNeural"
+    },
+    "因纽特语 · 加拿大（加拿大原住民音节） · iu-Cans-CA": {
+      "Siqiniq · 女声 · 通用 · 友好/积极 · iu-Cans-CA-SiqiniqNeural": "iu-Cans-CA-SiqiniqNeural",
+      "Taqqiq · 男声 · 通用 · 友好/积极 · iu-Cans-CA-TaqqiqNeural": "iu-Cans-CA-TaqqiqNeural"
+    },
+    "因纽特语 · 加拿大（拉丁转写） · iu-Latn-CA": {
+      "Siqiniq · 女声 · 通用 · 友好/积极 · iu-Latn-CA-SiqiniqNeural": "iu-Latn-CA-SiqiniqNeural",
+      "Taqqiq · 男声 · 通用 · 友好/积极 · iu-Latn-CA-TaqqiqNeural": "iu-Latn-CA-TaqqiqNeural"
+    },
+    "日语 · 日本 · ja-JP": {
+      "Keita · 男声 · 通用 · 友好/积极 · ja-JP-KeitaNeural": "ja-JP-KeitaNeural",
+      "Nanami · 女声 · 通用 · 友好/积极 · ja-JP-NanamiNeural": "ja-JP-NanamiNeural"
+    },
+    "爪哇语 · 印度尼西亚 · jv-ID": {
+      "Dimas · 男声 · 通用 · 友好/积极 · jv-ID-DimasNeural": "jv-ID-DimasNeural",
+      "Siti · 女声 · 通用 · 友好/积极 · jv-ID-SitiNeural": "jv-ID-SitiNeural"
+    },
+    "格鲁吉亚语 · 格鲁吉亚 · ka-GE": {
+      "Eka · 女声 · 通用 · 友好/积极 · ka-GE-EkaNeural": "ka-GE-EkaNeural",
+      "Giorgi · 男声 · 通用 · 友好/积极 · ka-GE-GiorgiNeural": "ka-GE-GiorgiNeural"
+    },
+    "哈萨克语 · 哈萨克斯坦 · kk-KZ": {
+      "Aigul · 女声 · 通用 · 友好/积极 · kk-KZ-AigulNeural": "kk-KZ-AigulNeural",
+      "Daulet · 男声 · 通用 · 友好/积极 · kk-KZ-DauletNeural": "kk-KZ-DauletNeural"
+    },
+    "高棉语 · 柬埔寨 · km-KH": {
+      "Piseth · 男声 · 通用 · 友好/积极 · km-KH-PisethNeural": "km-KH-PisethNeural",
+      "Sreymom · 女声 · 通用 · 友好/积极 · km-KH-SreymomNeural": "km-KH-SreymomNeural"
+    },
+    "卡纳达语 · 印度 · kn-IN": {
+      "Gagan · 男声 · 通用 · 友好/积极 · kn-IN-GaganNeural": "kn-IN-GaganNeural",
+      "Sapna · 女声 · 通用 · 友好/积极 · kn-IN-SapnaNeural": "kn-IN-SapnaNeural"
+    },
+    "韩语 · 韩国 · ko-KR": {
+      "HyunsuMultilingual · 男声 · 通用 · 友好/积极 · ko-KR-HyunsuMultilingualNeural": "ko-KR-HyunsuMultilingualNeural",
+      "InJoon · 男声 · 通用 · 友好/积极 · ko-KR-InJoonNeural": "ko-KR-InJoonNeural",
+      "SunHi · 女声 · 通用 · 友好/积极 · ko-KR-SunHiNeural": "ko-KR-SunHiNeural"
+    },
+    "老挝语 · 老挝 · lo-LA": {
+      "Chanthavong · 男声 · 通用 · 友好/积极 · lo-LA-ChanthavongNeural": "lo-LA-ChanthavongNeural",
+      "Keomany · 女声 · 通用 · 友好/积极 · lo-LA-KeomanyNeural": "lo-LA-KeomanyNeural"
+    },
+    "立陶宛语 · 立陶宛 · lt-LT": {
+      "Leonas · 男声 · 通用 · 友好/积极 · lt-LT-LeonasNeural": "lt-LT-LeonasNeural",
+      "Ona · 女声 · 通用 · 友好/积极 · lt-LT-OnaNeural": "lt-LT-OnaNeural"
+    },
+    "拉脱维亚语 · 拉脱维亚 · lv-LV": {
+      "Everita · 女声 · 通用 · 友好/积极 · lv-LV-EveritaNeural": "lv-LV-EveritaNeural",
+      "Nils · 男声 · 通用 · 友好/积极 · lv-LV-NilsNeural": "lv-LV-NilsNeural"
+    },
+    "马其顿语 · 北马其顿 · mk-MK": {
+      "Aleksandar · 男声 · 通用 · 友好/积极 · mk-MK-AleksandarNeural": "mk-MK-AleksandarNeural",
+      "Marija · 女声 · 通用 · 友好/积极 · mk-MK-MarijaNeural": "mk-MK-MarijaNeural"
+    },
+    "马拉雅拉姆语 · 印度 · ml-IN": {
+      "Midhun · 男声 · 通用 · 友好/积极 · ml-IN-MidhunNeural": "ml-IN-MidhunNeural",
+      "Sobhana · 女声 · 通用 · 友好/积极 · ml-IN-SobhanaNeural": "ml-IN-SobhanaNeural"
+    },
+    "蒙古语 · 蒙古 · mn-MN": {
+      "Bataa · 男声 · 通用 · 友好/积极 · mn-MN-BataaNeural": "mn-MN-BataaNeural",
+      "Yesui · 女声 · 通用 · 友好/积极 · mn-MN-YesuiNeural": "mn-MN-YesuiNeural"
+    },
+    "马拉地语 · 印度 · mr-IN": {
+      "Aarohi · 女声 · 通用 · 友好/积极 · mr-IN-AarohiNeural": "mr-IN-AarohiNeural",
+      "Manohar · 男声 · 通用 · 友好/积极 · mr-IN-ManoharNeural": "mr-IN-ManoharNeural"
+    },
+    "马来语 · 马来西亚 · ms-MY": {
+      "Osman · 男声 · 通用 · 友好/积极 · ms-MY-OsmanNeural": "ms-MY-OsmanNeural",
+      "Yasmin · 女声 · 通用 · 友好/积极 · ms-MY-YasminNeural": "ms-MY-YasminNeural"
+    },
+    "马耳他语 · 马耳他 · mt-MT": {
+      "Grace · 女声 · 通用 · 友好/积极 · mt-MT-GraceNeural": "mt-MT-GraceNeural",
+      "Joseph · 男声 · 通用 · 友好/积极 · mt-MT-JosephNeural": "mt-MT-JosephNeural"
+    },
+    "缅甸语 · 缅甸 · my-MM": {
+      "Nilar · 女声 · 通用 · 友好/积极 · my-MM-NilarNeural": "my-MM-NilarNeural",
+      "Thiha · 男声 · 通用 · 友好/积极 · my-MM-ThihaNeural": "my-MM-ThihaNeural"
+    },
+    "挪威语 · 挪威 · nb-NO": {
+      "Finn · 男声 · 通用 · 友好/积极 · nb-NO-FinnNeural": "nb-NO-FinnNeural",
+      "Pernille · 女声 · 通用 · 友好/积极 · nb-NO-PernilleNeural": "nb-NO-PernilleNeural"
+    },
+    "尼泊尔语 · 尼泊尔 · ne-NP": {
+      "Hemkala · 女声 · 通用 · 友好/积极 · ne-NP-HemkalaNeural": "ne-NP-HemkalaNeural",
+      "Sagar · 男声 · 通用 · 友好/积极 · ne-NP-SagarNeural": "ne-NP-SagarNeural"
+    },
+    "荷兰语 · 比利时 · nl-BE": {
+      "Arnaud · 男声 · 通用 · 友好/积极 · nl-BE-ArnaudNeural": "nl-BE-ArnaudNeural",
+      "Dena · 女声 · 通用 · 友好/积极 · nl-BE-DenaNeural": "nl-BE-DenaNeural"
+    },
+    "荷兰语 · 荷兰 · nl-NL": {
+      "Colette · 女声 · 通用 · 友好/积极 · nl-NL-ColetteNeural": "nl-NL-ColetteNeural",
+      "Fenna · 女声 · 通用 · 友好/积极 · nl-NL-FennaNeural": "nl-NL-FennaNeural",
+      "Maarten · 男声 · 通用 · 友好/积极 · nl-NL-MaartenNeural": "nl-NL-MaartenNeural"
+    },
+    "波兰语 · 波兰 · pl-PL": {
+      "Marek · 男声 · 通用 · 友好/积极 · pl-PL-MarekNeural": "pl-PL-MarekNeural",
+      "Zofia · 女声 · 通用 · 友好/积极 · pl-PL-ZofiaNeural": "pl-PL-ZofiaNeural"
+    },
+    "普什图语 · 阿富汗 · ps-AF": {
+      "GulNawaz · 男声 · 通用 · 友好/积极 · ps-AF-GulNawazNeural": "ps-AF-GulNawazNeural",
+      "Latifa · 女声 · 通用 · 友好/积极 · ps-AF-LatifaNeural": "ps-AF-LatifaNeural"
+    },
+    "葡萄牙语 · 巴西 · pt-BR": {
+      "Antonio · 男声 · 通用 · 友好/积极 · pt-BR-AntonioNeural": "pt-BR-AntonioNeural",
+      "Francisca · 女声 · 通用 · 友好/积极 · pt-BR-FranciscaNeural": "pt-BR-FranciscaNeural",
+      "ThalitaMultilingual · 女声 · 通用 · 友好/积极 · pt-BR-ThalitaMultilingualNeural": "pt-BR-ThalitaMultilingualNeural"
+    },
+    "葡萄牙语 · 葡萄牙 · pt-PT": {
+      "Duarte · 男声 · 通用 · 友好/积极 · pt-PT-DuarteNeural": "pt-PT-DuarteNeural",
+      "Raquel · 女声 · 通用 · 友好/积极 · pt-PT-RaquelNeural": "pt-PT-RaquelNeural"
+    },
+    "罗马尼亚语 · 罗马尼亚 · ro-RO": {
+      "Alina · 女声 · 通用 · 友好/积极 · ro-RO-AlinaNeural": "ro-RO-AlinaNeural",
+      "Emil · 男声 · 通用 · 友好/积极 · ro-RO-EmilNeural": "ro-RO-EmilNeural"
+    },
+    "俄语 · 俄罗斯 · ru-RU": {
+      "Dmitry · 男声 · 通用 · 友好/积极 · ru-RU-DmitryNeural": "ru-RU-DmitryNeural",
+      "Svetlana · 女声 · 通用 · 友好/积极 · ru-RU-SvetlanaNeural": "ru-RU-SvetlanaNeural"
+    },
+    "僧伽罗语 · 斯里兰卡 · si-LK": {
+      "Sameera · 男声 · 通用 · 友好/积极 · si-LK-SameeraNeural": "si-LK-SameeraNeural",
+      "Thilini · 女声 · 通用 · 友好/积极 · si-LK-ThiliniNeural": "si-LK-ThiliniNeural"
+    },
+    "斯洛伐克语 · 斯洛伐克 · sk-SK": {
+      "Lukas · 男声 · 通用 · 友好/积极 · sk-SK-LukasNeural": "sk-SK-LukasNeural",
+      "Viktoria · 女声 · 通用 · 友好/积极 · sk-SK-ViktoriaNeural": "sk-SK-ViktoriaNeural"
+    },
+    "斯洛文尼亚语 · 斯洛文尼亚 · sl-SI": {
+      "Petra · 女声 · 通用 · 友好/积极 · sl-SI-PetraNeural": "sl-SI-PetraNeural",
+      "Rok · 男声 · 通用 · 友好/积极 · sl-SI-RokNeural": "sl-SI-RokNeural"
+    },
+    "索马里语 · 索马里 · so-SO": {
+      "Muuse · 男声 · 通用 · 友好/积极 · so-SO-MuuseNeural": "so-SO-MuuseNeural",
+      "Ubax · 女声 · 通用 · 友好/积极 · so-SO-UbaxNeural": "so-SO-UbaxNeural"
+    },
+    "阿尔巴尼亚语 · 阿尔巴尼亚 · sq-AL": {
+      "Anila · 女声 · 通用 · 友好/积极 · sq-AL-AnilaNeural": "sq-AL-AnilaNeural",
+      "Ilir · 男声 · 通用 · 友好/积极 · sq-AL-IlirNeural": "sq-AL-IlirNeural"
+    },
+    "塞尔维亚语 · 塞尔维亚 · sr-RS": {
+      "Nicholas · 男声 · 通用 · 友好/积极 · sr-RS-NicholasNeural": "sr-RS-NicholasNeural",
+      "Sophie · 女声 · 通用 · 友好/积极 · sr-RS-SophieNeural": "sr-RS-SophieNeural"
+    },
+    "巽他语 · 印度尼西亚 · su-ID": {
+      "Jajang · 男声 · 通用 · 友好/积极 · su-ID-JajangNeural": "su-ID-JajangNeural",
+      "Tuti · 女声 · 通用 · 友好/积极 · su-ID-TutiNeural": "su-ID-TutiNeural"
+    },
+    "瑞典语 · 瑞典 · sv-SE": {
+      "Mattias · 男声 · 通用 · 友好/积极 · sv-SE-MattiasNeural": "sv-SE-MattiasNeural",
+      "Sofie · 女声 · 通用 · 友好/积极 · sv-SE-SofieNeural": "sv-SE-SofieNeural"
+    },
+    "斯瓦希里语 · 肯尼亚 · sw-KE": {
+      "Rafiki · 男声 · 通用 · 友好/积极 · sw-KE-RafikiNeural": "sw-KE-RafikiNeural",
+      "Zuri · 女声 · 通用 · 友好/积极 · sw-KE-ZuriNeural": "sw-KE-ZuriNeural"
+    },
+    "斯瓦希里语 · 坦桑尼亚 · sw-TZ": {
+      "Daudi · 男声 · 通用 · 友好/积极 · sw-TZ-DaudiNeural": "sw-TZ-DaudiNeural",
+      "Rehema · 女声 · 通用 · 友好/积极 · sw-TZ-RehemaNeural": "sw-TZ-RehemaNeural"
+    },
+    "泰米尔语 · 印度 · ta-IN": {
+      "Pallavi · 女声 · 通用 · 友好/积极 · ta-IN-PallaviNeural": "ta-IN-PallaviNeural",
+      "Valluvar · 男声 · 通用 · 友好/积极 · ta-IN-ValluvarNeural": "ta-IN-ValluvarNeural"
+    },
+    "泰米尔语 · 斯里兰卡 · ta-LK": {
+      "Kumar · 男声 · 通用 · 友好/积极 · ta-LK-KumarNeural": "ta-LK-KumarNeural",
+      "Saranya · 女声 · 通用 · 友好/积极 · ta-LK-SaranyaNeural": "ta-LK-SaranyaNeural"
+    },
+    "泰米尔语 · 马来西亚 · ta-MY": {
+      "Kani · 女声 · 通用 · 友好/积极 · ta-MY-KaniNeural": "ta-MY-KaniNeural",
+      "Surya · 男声 · 通用 · 友好/积极 · ta-MY-SuryaNeural": "ta-MY-SuryaNeural"
+    },
+    "泰米尔语 · 新加坡 · ta-SG": {
+      "Anbu · 男声 · 通用 · 友好/积极 · ta-SG-AnbuNeural": "ta-SG-AnbuNeural",
+      "Venba · 女声 · 通用 · 友好/积极 · ta-SG-VenbaNeural": "ta-SG-VenbaNeural"
+    },
+    "泰卢固语 · 印度 · te-IN": {
+      "Mohan · 男声 · 通用 · 友好/积极 · te-IN-MohanNeural": "te-IN-MohanNeural",
+      "Shruti · 女声 · 通用 · 友好/积极 · te-IN-ShrutiNeural": "te-IN-ShrutiNeural"
+    },
+    "泰语 · TH · th-TH": {
+      "Niwat · 男声 · 通用 · 友好/积极 · th-TH-NiwatNeural": "th-TH-NiwatNeural",
+      "Premwadee · 女声 · 通用 · 友好/积极 · th-TH-PremwadeeNeural": "th-TH-PremwadeeNeural"
+    },
+    "土耳其语 · 土耳其 · tr-TR": {
+      "Ahmet · 男声 · 通用 · 友好/积极 · tr-TR-AhmetNeural": "tr-TR-AhmetNeural",
+      "Emel · 女声 · 通用 · 友好/积极 · tr-TR-EmelNeural": "tr-TR-EmelNeural"
+    },
+    "乌克兰语 · 乌克兰 · uk-UA": {
+      "Ostap · 男声 · 通用 · 友好/积极 · uk-UA-OstapNeural": "uk-UA-OstapNeural",
+      "Polina · 女声 · 通用 · 友好/积极 · uk-UA-PolinaNeural": "uk-UA-PolinaNeural"
+    },
+    "乌尔都语 · 印度 · ur-IN": {
+      "Gul · 女声 · 通用 · 友好/积极 · ur-IN-GulNeural": "ur-IN-GulNeural",
+      "Salman · 男声 · 通用 · 友好/积极 · ur-IN-SalmanNeural": "ur-IN-SalmanNeural"
+    },
+    "乌尔都语 · 巴基斯坦 · ur-PK": {
+      "Asad · 男声 · 通用 · 友好/积极 · ur-PK-AsadNeural": "ur-PK-AsadNeural",
+      "Uzma · 女声 · 通用 · 友好/积极 · ur-PK-UzmaNeural": "ur-PK-UzmaNeural"
+    },
+    "乌兹别克语 · 乌兹别克斯坦 · uz-UZ": {
+      "Madina · 女声 · 通用 · 友好/积极 · uz-UZ-MadinaNeural": "uz-UZ-MadinaNeural",
+      "Sardor · 男声 · 通用 · 友好/积极 · uz-UZ-SardorNeural": "uz-UZ-SardorNeural"
+    },
+    "越南语 · 越南 · vi-VN": {
+      "HoaiMy · 女声 · 通用 · 友好/积极 · vi-VN-HoaiMyNeural": "vi-VN-HoaiMyNeural",
+      "NamMinh · 男声 · 通用 · 友好/积极 · vi-VN-NamMinhNeural": "vi-VN-NamMinhNeural"
+    },
+    "中文 · 中国大陆（普通话） · zh-CN": {
+      "晓晓 · 女声 · 新闻/小说 · 温暖 · zh-CN-XiaoxiaoNeural": "zh-CN-XiaoxiaoNeural",
+      "晓伊 · 女声 · 动画/小说 · 活泼 · zh-CN-XiaoyiNeural": "zh-CN-XiaoyiNeural",
+      "云健 · 男声 · 体育/小说 · 热情 · zh-CN-YunjianNeural": "zh-CN-YunjianNeural",
+      "云希 · 男声 · 小说 · 活泼/阳光 · zh-CN-YunxiNeural": "zh-CN-YunxiNeural",
+      "云夏 · 男声 · 动画/小说 · 可爱 · zh-CN-YunxiaNeural": "zh-CN-YunxiaNeural",
+      "云扬 · 男声 · 新闻 · 专业/可靠 · zh-CN-YunyangNeural": "zh-CN-YunyangNeural"
+    },
+    "中文 · 中国辽宁（东北官话） · zh-CN-liaoning": {
+      "晓北 · 女声 · 方言 · 幽默 · zh-CN-liaoning-XiaobeiNeural": "zh-CN-liaoning-XiaobeiNeural"
+    },
+    "中文 · 中国陕西（中原官话） · zh-CN-shaanxi": {
+      "晓妮 · 女声 · 方言 · 明亮 · zh-CN-shaanxi-XiaoniNeural": "zh-CN-shaanxi-XiaoniNeural"
+    },
+    "中文 · 中国香港（粤语） · zh-HK": {
+      "晓佳 · 女声 · 通用 · 友好/积极 · zh-HK-HiuGaaiNeural": "zh-HK-HiuGaaiNeural",
+      "晓曼 · 女声 · 通用 · 友好/积极 · zh-HK-HiuMaanNeural": "zh-HK-HiuMaanNeural",
+      "云龙 · 男声 · 通用 · 友好/积极 · zh-HK-WanLungNeural": "zh-HK-WanLungNeural"
+    },
+    "中文 · 中国台湾（国语） · zh-TW": {
+      "晓臻 · 女声 · 通用 · 友好/积极 · zh-TW-HsiaoChenNeural": "zh-TW-HsiaoChenNeural",
+      "晓雨 · 女声 · 通用 · 友好/积极 · zh-TW-HsiaoYuNeural": "zh-TW-HsiaoYuNeural",
+      "云哲 · 男声 · 通用 · 友好/积极 · zh-TW-YunJheNeural": "zh-TW-YunJheNeural"
+    },
+    "祖鲁语 · 南非 · zu-ZA": {
+      "Thando · 女声 · 通用 · 友好/积极 · zu-ZA-ThandoNeural": "zu-ZA-ThandoNeural",
+      "Themba · 男声 · 通用 · 友好/积极 · zu-ZA-ThembaNeural": "zu-ZA-ThembaNeural"
+    }
+  }
+}
